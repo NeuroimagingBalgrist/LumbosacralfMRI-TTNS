@@ -175,5 +175,5 @@ BOLD signal change and mean Z-statistics use a two-way repeated-measures ANOVA w
 
 ## 9. How to cite
 
-If you use this pipeline, please cite Kündig et al. (paper reference to be added on publication).
+If you use this pipeline, please cite Kündig et al. 2026 (doi: https://doi.org/10.1162/IMAG.a.1478).
 The pipeline derives from LufMRI-pip (https://doi.org/10.1162/imag_a_00227).
